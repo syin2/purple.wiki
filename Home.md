@@ -4,4 +4,14 @@ Purple is a cape for BeagleBone Black, one of the most powerful single board com
 In order to play with purple, we need to have a full fledged operating system running on the BBB.
 ## Software Preparation
 * For Windows Users:
-
+1. [Embedded Linux Image](https://debian.beagleboard.org/images/bone-debian-8.6-lxqt-4gb-armhf-2016-11-06-4gb.img.xz)
+2. [7-zip](http://www.7-zip.org)
+3. [Etcher](https://etcher.io)
+4. [BBB Windows Driver](https://beagleboard.org/static/Drivers/Windows/BONE_D64.exe)
+5. [Putty](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)
+* For Mac Users:
+1. [Embedded Linux Image](https://debian.beagleboard.org/images/bone-debian-8.6-lxqt-4gb-armhf-2016-11-06-4gb.img.xz)
+2. [BBB Mac Driver (Network)](https://beagleboard.org/static/Drivers/MacOSX/RNDIS/HoRNDIS.pkg)
+3. [BBB Mac Driver (Serial)](https://beagleboard.org/static/Drivers/MacOSX/FTDI/EnergiaFTDIDrivers2.2.18.pkg)
+* For Ubuntu Users:
+1. [Embedded Linux Image](https://debian.beagleboard.org/images/bone-debian-8.6-lxqt-4gb-armhf-2016-11-06-4gb.img.xz)
