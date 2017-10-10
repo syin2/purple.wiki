@@ -1,7 +1,7 @@
 Welcome to the Purple V2.0 wiki!
 # Get Started for Purple V2.0
 Purple is a cape for BeagleBone Black (BBB), one of the most powerful single board computer on the market. 
-In order to play with purple, we need to have a full fledged operating system running on the BBB.
+In order to play with purple, we need to have a full-fledged operating system running on the BBB.
 ## Software Preparation
 * For Windows Users:
 1. [Embedded Linux Image](https://debian.beagleboard.org/images/bone-debian-8.6-lxqt-4gb-armhf-2016-11-06-4gb.img.xz): to be the OS running on BBB.
